@@ -2,7 +2,7 @@
 
 **Official text only.**
 - EU acts are captured from the EU Publications Office in Spanish and English.
-- Spanish law comes from the BOE consolidated-text API.
+- Spanish law comes from the BOE: the LOPDGDD from the consolidated-text open data API, ENS from the BOE pages of the original publication and the consolidated text.
 - Each pack's `SOURCES.md` records the capture hashes and corrigenda, and a test quotes the text.
 
 **Coverage.** Every pack accounts for every unit of its source in `coverage.yaml`, either covered or excluded with a reason.
